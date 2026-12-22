@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.7.2] - 2026-12-22
+
+### Security
+- Added `.github/dependabot.yml` for weekly GitHub Actions CVE monitoring (closes #36).
+
 ## [0.7.1] - 2026-11-23
 - Supply Let's Encrypt Gen-Y intermediate CA bundle (.github/certs/letsencrypt_geny_intermediates.pem) and effective TLS servername in .github/workflows/deploy-ftp.yml so FTPS certificate chain validation succeeds across GitHub Actions runners (closes #34).
 
